@@ -1,0 +1,40 @@
+# --- 禁止入库的内容（安全与法律原因）---
+# 漏洞利用二进制与中间产物
+*.so
+*.ko
+cve*
+exp64*
+payload*
+artifacts/
+build/
+bin/
+*.zip
+*.tar
+*.tar.gz
+*.img
+*.bin
+
+# 厂商私有文件 / 抓包
+*.apk
+*.dex
+*.odex
+*.vdex
+*.oat
+props.txt
+dmesg*
+pstore*
+*.log
+
+# 本机具体信息（避免泄露个人设备标识）
+*.local.md
+device-info*
+serial*
+
+# --- 常规忽略 ---
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+node_modules/
