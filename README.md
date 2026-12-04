@@ -203,4 +203,5 @@ adb shell /data/adb/modules/zygisk_vector/cli status
 
 ## 10. 许可证
 
-建议采用 **GPL-3.0**（与 Magisk 生态一致）。使用前请确认所引用上游代码的许可证兼容性。
+本项目采用 **GPL-3.0**（见仓库根目录 `LICENSE`，与 Magisk 生态一致）。
+使用前请确认所引用上游代码的许可证兼容性。
